@@ -437,8 +437,13 @@
             </div>
         </div>
     </div>
-
+    <audio id="meow-sound" src="sounds/meow.mp3" preload="auto"></audio>
     <script>
+        document.addEventListener("click", function() {
+        const meow = document.getElementById("meow-sound");
+        meow.currentTime = 0; // restart if already playing
+        meow.play();
+    });
         let todos = [];
         let nextId = 1;
 

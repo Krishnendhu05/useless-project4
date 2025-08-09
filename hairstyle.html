@@ -366,6 +366,9 @@
     </style>
 </head>
 <body>
+    
+
+
      <!-- Paw Back Button -->
     <a href="javascript:history.back()" class="paw-back-btn" title="Go Back">
         🐾
@@ -444,8 +447,14 @@
             <p class="modal-subtitle" id="modalSubtitle"></p>
         </div>
     </div>
+    <audio id="meow-sound" src="sounds/meow.mp3" preload="auto"></audio>
 
     <script>
+        document.addEventListener("click", function() {
+        const meow = document.getElementById("meow-sound");
+        meow.currentTime = 0; // restart if already playing
+        meow.play();
+    });
         const hairstyleData = {
             'Classic Fluff': {
                 image : 'images/cowboy.jpg',

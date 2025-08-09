@@ -448,8 +448,13 @@
             <p class="modal-subtitle" id="modalSubtitle"></p>
         </div>
     </div>
-
+    <audio id="meow-sound" src="sounds/meow.mp3" preload="auto"></audio>
     <script>
+        document.addEventListener("click", function() {
+        const meow = document.getElementById("meow-sound");
+        meow.currentTime = 0; // restart if already playing
+        meow.play();
+    });
         const outfitData = {
             'Royal Velvet': {
                 image: 'images/royal.png',
