@@ -1,31 +1,33 @@
 <img width="3188" height="1202" alt="frame (3)" src="https://github.com/user-attachments/assets/517ad8e9-ad22-457d-9538-a9e62d137cd7" />
 
 
-# [Project Name] 🎯
+# Furfolio🎯
 
 
 ## Basic Details
-### Team Name: [Name]
+### Team Name: Stack
 
 
 ### Team Members
-- Team Lead: [Name] - [College]
-- Member 2: [Name] - [College]
-- Member 3: [Name] - [College]
+
+- Member 1: J Sree Lakhsmi- GEC Palakkad
+- Member 3: Krishnendhu S- GEC Palakkad
 
 ### Project Description
-[2-3 lines about what your project does]
+FurFolio is the ultimate lifestyle hub for cats, where our furry friends can pick hairstyles, choose costumes, write their diaries, and keep track of their very busy to-do lists.
+
 
 ### The Problem (that doesn't exist)
-[What ridiculous problem are you solving?]
+Cats lead chaotic lives — chasing laser dots, knocking over water glasses, and napping in 17 different places. Without proper organization and style options, how will they manage their schedules and look fabulous?
+
 
 ### The Solution (that nobody asked for)
-[How are you solving it? Keep it fun!]
+FurFolio gives cats everything they never knew they needed: a digital space to choose hairstyles, plan their day, dress for success, and pen down their deepest meow-thoughts — all in one purrfectly useless app.
 
 ## Technical Details
 ### Technologies/Components Used
 For Software:
-- [Languages used]
+- HTML,CSS Javaascript
 - [Frameworks used]
 - [Libraries used]
 - [Tools used]
@@ -47,14 +49,22 @@ For Software:
 For Software:
 
 # Screenshots (Add at least 3)
-![Screenshot1](Add screenshot 1 here with proper name)
-*Add caption explaining what this shows*
+<img width="1890" height="916" alt="image" src="https://github.com/user-attachments/assets/4df9af15-ce6f-4a7e-b05d-6e28908fa394" />
 
-![Screenshot2](Add screenshot 2 here with proper name)
-*Add caption explaining what this shows*
+this is the home page
 
-![Screenshot3](Add screenshot 3 here with proper name)
-*Add caption explaining what this shows*
+<img width="1886" height="917" alt="image" src="https://github.com/user-attachments/assets/423a1ffa-279d-40a2-8dc3-9eda0909e55c" />
+this is the outfit session
+
+<img width="1882" height="915" alt="image" src="https://github.com/user-attachments/assets/63c826ca-6ac3-4283-afa9-49f60ab95615" />
+
+this is the hairstyle session
+
+<img width="1882" height="913" alt="image" src="https://github.com/user-attachments/assets/bf498e28-ad0d-41fb-a9f5-d897fa50ba77" />
+this is the diary session
+
+<img width="1873" height="923" alt="image" src="https://github.com/user-attachments/assets/10bf1d62-ce3d-4a72-9a4a-f1d2b68025eb" />
+this is the to-do list
 
 # Diagrams
 ![Workflow](Add your workflow/architecture diagram here)
@@ -81,7 +91,7 @@ For Hardware:
 
 ### Project Demo
 # Video
-[Add your demo video link here]
+Hosted link: https://krishnendhu05.github.io/useless-project4/
 *Explain what the video demonstrates*
 
 # Additional Demos
